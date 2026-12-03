@@ -1,0 +1,239 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nail Voguee Studio</title>
+
+    <link rel="stylesheet" href="../CSS/booking.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="header">
+
+        <nav class="navbar">
+
+            <a href="homepage.html" class="logo">
+                NAIL <span>VOGUEE</span>
+                <small>STUDIO</small>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="homepage.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <!-- BOOK NOW BUTTON -->
+            <button class="nav-book" id="homeBookNow">
+                Book Now
+            </button>
+
+        </nav>
+
+    </header>
+
+
+    <!-- HOME HERO -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <p class="hero-small">WELCOME TO NAIL VOGUEE STUDIO</p>
+
+            <h1>
+                Your Nails,<br>
+                Your <span>Style.</span>
+            </h1>
+
+            <p>
+                Discover beautiful nail art, elegant extensions
+                and luxury nail care designed just for you.
+            </p>
+
+            <button class="hero-book-btn" id="heroBookNow">
+                Book Your Appointment →
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- SERVICES -->
+    <section class="services-section">
+
+        <p class="section-small">OUR BEAUTY SERVICES</p>
+
+        <h2>Make Your Nails <span>Beautiful</span></h2>
+
+        <div class="service-cards">
+
+            <div class="service-card">
+                <h3>💅 Nail Extensions</h3>
+                <p>Elegant and stylish nail extensions.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>✨ Chrome Nails</h3>
+                <p>Shiny and glamorous chrome designs.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>🌸 Nail Art</h3>
+                <p>Beautiful nail art for every occasion.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- BOOKING POPUP -->
+    <div class="booking-modal" id="bookingPopup">
+
+        <div class="booking-modal-content">
+
+            <!-- CLOSE BUTTON -->
+            <button class="modal-close" id="closeBookingPopup"
+                    type="button" aria-label="Close popup">
+                &times;
+            </button>
+
+            <div class="modal-icon">💅</div>
+
+            <p class="modal-small-title">
+                NAIL VOGUEE STUDIO
+            </p>
+
+            <h2>Book Your <span>Beauty</span></h2>
+
+            <p class="modal-description">
+                Choose your favourite nail service and reserve
+                your beauty appointment.
+            </p>
+
+
+            <!-- BOOKING FORM -->
+            <form id="homeBookingForm">
+
+                <input type="text"
+                       id="homeName"
+                       placeholder="Full Name"
+                       minlength="2"
+                       required>
+
+                <input type="tel"
+                       id="homePhone"
+                       placeholder="10-digit Phone Number"
+                       pattern="[0-9]{10}"
+                       maxlength="10"
+                       required>
+
+                <input type="email"
+                       id="homeEmail"
+                       placeholder="Email Address"
+                       required>
+
+                <select id="homeService" required>
+
+                    <option value="">Select Nail Service</option>
+                    <option>Nail Extensions</option>
+                    <option>Gel Nail Art</option>
+                    <option>French Nails</option>
+                    <option>Wedding Nails</option>
+                    <option>Chrome Nails</option>
+                    <option>Glitter Nail Art</option>
+                    <option>3D Nail Art</option>
+                    <option>Nail Removal</option>
+                    <option>Manicure</option>
+
+                </select>
+
+                <input type="date"
+                       id="homeDate"
+                       required>
+
+                <select id="homeTime" required>
+
+                    <option value="">Select Appointment Time</option>
+                    <option>10:00 AM</option>
+                    <option>11:00 AM</option>
+                    <option>12:00 PM</option>
+                    <option>01:00 PM</option>
+                    <option>02:00 PM</option>
+                    <option>03:00 PM</option>
+                    <option>04:00 PM</option>
+                    <option>05:00 PM</option>
+                    <option>06:00 PM</option>
+
+                </select>
+
+                <textarea id="homeMessage"
+                          rows="3"
+                          placeholder="Special request (optional)"></textarea>
+
+                <button type="submit" class="modal-book-btn">
+                    Confirm Booking →
+                </button>
+
+            </form>
+
+
+            <!-- SUCCESS POPUP CONTENT -->
+            <div class="home-booking-success" id="homeBookingSuccess">
+
+                <div class="success-check">✓</div>
+
+                <p class="modal-small-title">
+                    NAIL VOGUEE STUDIO
+                </p>
+
+                <h3>Booking <span>Confirmed!</span></h3>
+
+                <p id="homeSuccessMessage"></p>
+
+                <div class="success-details">
+                    <p><strong>Service:</strong> <span id="successService"></span></p>
+                    <p><strong>Date:</strong> <span id="successDate"></span></p>
+                    <p><strong>Time:</strong> <span id="successTime"></span></p>
+                </div>
+
+                <button type="button" id="successDone">
+                    Done
+                </button>
+
+                <p class="success-footer">
+                    Beautiful Nails, Beautiful You 💗
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <h3>NAIL VOGUEE STUDIO</h3>
+
+        <p>Beautiful Nails, Beautiful You 💗</p>
+
+        <p>© 2026 Nail Voguee Studio. All Rights Reserved.</p>
+
+    </footer>
+
+
+    <script src="../JAVASCRIPT/homepage.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,857 @@
+
+/* =========================================
+   NAIL VOGUEE STUDIO
+   LUXURY HOMEPAGE CSS
+   Burgundy + Rose Gold + Champagne
+========================================= */
+
+
+/* =========================================
+   1. COLOUR PALETTE
+========================================= */
+
+:root {
+    --cream: #F8F0E8;
+    --burgundy: #4A102A;
+    --button: #6D1938;
+    --rose-gold: #B76E79;
+    --ivory: #FFFDF9;
+    --gold: #D8B77A;
+    --text: #553B42;
+}
+
+
+/* =========================================
+   2. GENERAL
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", sans-serif;
+    background: var(--cream);
+    color: var(--burgundy);
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+}
+
+button {
+    font-family: inherit;
+}
+
+
+/* =========================================
+   3. NAVIGATION
+========================================= */
+
+.header {
+    width: 100%;
+    padding: 22px 8%;
+    background: var(--cream);
+    position: relative;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+
+/* Logo */
+
+.logo {
+    color: var(--burgundy);
+    font-size: 21px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    line-height: 1.2;
+}
+
+.logo span {
+    color: var(--rose-gold);
+}
+
+.logo small {
+    display: block;
+    text-align: center;
+    font-size: 10px;
+    letter-spacing: 6px;
+    margin-top: 5px;
+}
+
+
+/* Navigation Links */
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: var(--burgundy);
+    font-size: 14px;
+    transition: 0.3s;
+    position: relative;
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0;
+    height: 2px;
+    background: var(--rose-gold);
+    transition: 0.3s;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--rose-gold);
+}
+
+.nav-links a.active {
+    font-weight: 600;
+}
+
+
+/* Book Button */
+
+.nav-book {
+    background: var(--burgundy);
+    color: white;
+    padding: 13px 22px;
+    border-radius: 30px;
+    font-size: 13px;
+    transition: 0.3s;
+    white-space: nowrap;
+}
+
+.nav-book:hover {
+    background: var(--rose-gold);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px #B76E7930;
+}
+
+
+/* Mobile Menu Button */
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    color: var(--burgundy);
+    font-size: 26px;
+    cursor: pointer;
+}
+
+
+/* =========================================
+   4. HERO SECTION
+========================================= */
+
+.hero {
+    min-height: 82vh;
+    padding: 65px 8%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 60px;
+    overflow: hidden;
+}
+
+
+/* Hero Content */
+
+.hero-content {
+    max-width: 570px;
+    flex: 1;
+
+    animation: popupLeft 1s ease-out both;
+}
+
+
+/* Small Heading */
+
+.eyebrow {
+    color: var(--rose-gold);
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+    font-weight: 600;
+
+    animation: popupUp 1s ease-out 0.2s both;
+}
+
+
+/* Main Heading */
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(48px, 6vw, 82px);
+    font-weight: 500;
+    line-height: 1.1;
+    color: var(--burgundy);
+
+    animation: popupUp 1s ease-out 0.3s both;
+}
+
+.hero h1 span {
+    color: var(--rose-gold);
+    font-style: italic;
+}
+
+
+/* Description */
+
+.hero-description {
+    max-width: 430px;
+    color: var(--text);
+
+    font-size: 15px;
+    line-height: 1.9;
+
+    margin: 25px 0 30px;
+
+    animation: popupUp 1s ease-out 0.5s both;
+}
+
+
+/* =========================================
+   5. HERO BUTTONS
+========================================= */
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    animation: popupUp 1s ease-out 0.7s both;
+}
+
+.btn-primary,
+.btn-secondary {
+    display: inline-block;
+
+    padding: 15px 25px;
+    border-radius: 30px;
+
+    font-size: 13px;
+    transition: all 0.4s ease;
+}
+
+
+/* Primary Button */
+
+.btn-primary {
+    background: var(--button);
+    color: white;
+}
+
+.btn-primary:hover {
+    background: var(--rose-gold);
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px #6D193840;
+}
+
+
+/* Secondary Button */
+
+.btn-secondary {
+    border: 1px solid var(--gold);
+    color: var(--burgundy);
+}
+
+.btn-secondary:hover {
+    background: var(--ivory);
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   6. HERO DETAILS
+========================================= */
+
+.hero-details {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+
+    margin-top: 45px;
+
+    animation: popupUp 1s ease-out 0.9s both;
+}
+
+.hero-details h3 {
+    color: var(--rose-gold);
+    font-size: 27px;
+    font-family: Georgia, serif;
+}
+
+.hero-details p {
+    color: var(--text);
+    font-size: 12px;
+    margin-top: 7px;
+}
+
+
+/* Vertical Line */
+
+.details-line {
+    height: 40px;
+    width: 1px;
+    background: var(--gold);
+}
+
+
+/* =========================================
+   7. HERO IMAGE
+========================================= */
+
+.hero-image {
+    width: 43%;
+    max-width: 460px;
+    position: relative;
+    flex-shrink: 0;
+
+    animation: popupRight 1.2s ease-out both;
+}
+
+
+/* Image Frame */
+
+.image-frame {
+    position: relative;
+    z-index: 2;
+}
+
+
+/* Main Image */
+
+.hero-image img {
+    width: 100%;
+    height: 530px;
+
+    object-fit: cover;
+    display: block;
+
+    border-radius: 230px 230px 20px 20px;
+
+    border: 8px solid var(--ivory);
+
+    box-shadow: 15px 15px 0 var(--gold);
+
+    transition: transform 0.6s ease,
+                box-shadow 0.6s ease;
+}
+
+
+/* Image Hover */
+
+.hero-image img:hover {
+    transform: scale(1.03);
+
+    box-shadow:
+        20px 20px 0 var(--gold),
+        0 20px 50px #4A102A20;
+}
+
+
+/* =========================================
+   8. FLOATING CARD
+========================================= */
+
+.floating-card {
+    position: absolute;
+    left: -45px;
+    bottom: 35px;
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    background: var(--ivory);
+    padding: 18px 25px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 10px 35px #4A102A18;
+
+    z-index: 3;
+
+    animation: floatingPopup 1s ease-out 1.2s both;
+}
+
+
+/* Card Icon */
+
+.card-icon {
+    color: var(--rose-gold);
+    font-size: 35px;
+}
+
+
+/* Card Text */
+
+.floating-card h4 {
+    font-size: 14px;
+    color: var(--burgundy);
+}
+
+.floating-card p {
+    color: var(--text);
+    font-size: 11px;
+    margin-top: 5px;
+}
+
+
+/* =========================================
+   9. DECORATIVE CIRCLE
+========================================= */
+
+.image-decoration {
+    position: absolute;
+    top: -30px;
+    right: -25px;
+
+    width: 110px;
+    height: 110px;
+
+    border: 1px solid var(--gold);
+    border-radius: 50%;
+
+    z-index: 1;
+
+    animation: circlePopup 1.5s ease-out both;
+}
+
+
+/* =========================================
+   10. BEAUTY QUOTE
+========================================= */
+
+.beauty-quote {
+    text-align: center;
+    padding: 65px 20px;
+
+    background: var(--ivory);
+
+    animation: popupUp 1.2s ease-out both;
+}
+
+.beauty-quote p {
+    color: var(--rose-gold);
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.beauty-quote h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(30px, 4vw, 48px);
+    font-weight: 500;
+    line-height: 1.3;
+    color: var(--burgundy);
+}
+
+.beauty-quote h2 span {
+    color: var(--rose-gold);
+    font-style: italic;
+}
+
+
+/* =========================================
+   11. FOOTER
+========================================= */
+
+.footer {
+    background: var(--burgundy);
+    color: white;
+    padding: 35px 8% 20px;
+}
+
+.footer-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+
+/* Footer Brand */
+
+.footer-brand h2 {
+    font-size: 20px;
+    letter-spacing: 1px;
+}
+
+.footer-brand h2 span {
+    color: var(--rose-gold);
+}
+
+.footer-brand p {
+    font-size: 10px;
+    letter-spacing: 5px;
+    margin-top: 5px;
+}
+
+
+/* Footer Tagline */
+
+.footer-tagline {
+    color: #E8C8D0;
+    font-size: 13px;
+}
+
+
+/* Footer Links */
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.footer-links a {
+    color: white;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: var(--gold);
+}
+
+
+/* Footer Bottom */
+
+.footer-bottom {
+    text-align: center;
+
+    border-top: 1px solid #ffffff25;
+
+    padding-top: 18px;
+    margin-top: 30px;
+}
+
+.footer-bottom p {
+    color: #E8C8D0;
+    font-size: 11px;
+}
+
+
+/* =========================================
+   12. POPUP ANIMATIONS
+========================================= */
+
+
+/* Content From Left */
+
+@keyframes popupLeft {
+
+    0% {
+        opacity: 0;
+        transform: translateX(-70px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+}
+
+
+/* Image From Right */
+
+@keyframes popupRight {
+
+    0% {
+        opacity: 0;
+        transform: translateX(70px) scale(0.9);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateX(0) scale(1);
+    }
+
+}
+
+
+/* Popup From Bottom */
+
+@keyframes popupUp {
+
+    0% {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* Floating Card Bounce */
+
+@keyframes floatingPopup {
+
+    0% {
+        opacity: 0;
+        transform: translateY(50px) scale(0.7);
+    }
+
+    70% {
+        opacity: 1;
+        transform: translateY(-8px) scale(1.05);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+
+}
+
+
+/* Decorative Circle */
+
+@keyframes circlePopup {
+
+    0% {
+        opacity: 0;
+        transform: scale(0) rotate(-90deg);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1) rotate(0);
+    }
+
+}
+
+
+/* =========================================
+   13. TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .header {
+        padding: 20px 5%;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 60px 5%;
+        gap: 35px;
+    }
+
+    .hero-image img {
+        height: 450px;
+    }
+
+    .floating-card {
+        left: -25px;
+    }
+
+}
+
+
+/* =========================================
+   14. MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 750px) {
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    /* Mobile Navigation */
+
+    .nav-links {
+        display: none;
+
+        position: absolute;
+        top: 85px;
+        left: 5%;
+
+        width: 90%;
+
+        background: var(--ivory);
+
+        flex-direction: column;
+        gap: 22px;
+
+        padding: 25px;
+
+        border-radius: 18px;
+
+        box-shadow: 0 10px 30px #4A102A15;
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .nav-book {
+        display: none;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+
+    /* Mobile Hero */
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+
+        padding: 45px 6%;
+        gap: 50px;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero h1 {
+        font-size: clamp(45px, 10vw, 65px);
+    }
+
+    .hero-description {
+        margin: 25px auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-details {
+        justify-content: center;
+    }
+
+
+    /* Mobile Image */
+
+    .hero-image {
+        width: 85%;
+        max-width: 400px;
+    }
+
+    .hero-image img {
+        height: 430px;
+    }
+
+    .floating-card {
+        left: -15px;
+    }
+
+
+    /* Mobile Footer */
+
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-links {
+        justify-content: center;
+    }
+
+}
+
+
+/* =========================================
+   15. SMALL MOBILE
+========================================= */
+
+@media (max-width: 400px) {
+
+    .logo {
+        font-size: 17px;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .hero-image img {
+        height: 350px;
+    }
+
+    .floating-card {
+        padding: 13px 16px;
+    }
+
+    .hero-details {
+        gap: 20px;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+        padding: 13px 18px;
+    }
+
+}
+
+
+/* =========================================
+   16. ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+
+}

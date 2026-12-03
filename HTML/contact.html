@@ -1,0 +1,216 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | Nail Voguee Studio</title>
+
+    <link rel="stylesheet" href="../CSS/contact.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <a href="homepage.html" class="logo">
+            NAIL VOGUEE
+            <span>STUDIO</span>
+        </a>
+
+        <nav>
+            <a href="homepage.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html" class="active">Contact</a>
+            <a href="booking.html" class="nav-book">Book Now ↗</a>
+        </nav>
+    </header>
+
+    <!-- Contact Hero -->
+    <section class="contact-banner">
+        <p class="subtitle">✦ WE WOULD LOVE TO HEAR FROM YOU ✦</p>
+
+        <h1>Let's <span>Connect</span></h1>
+
+        <p>
+            Have a question or want to book your
+            nail experience? We are here for you.
+        </p>
+
+        <div class="banner-line"></div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-container">
+
+        <!-- Contact Information -->
+        <div class="contact-info">
+
+            <p class="section-label">GET IN TOUCH</p>
+
+            <h2>Let's Make Your<br>
+                Nails <span>Beautiful</span>
+            </h2>
+
+            <p class="info-description">
+                Visit our studio or send us a message.
+                We can't wait to create something beautiful
+                for your nails.
+            </p>
+
+            <div class="info-box">
+                <div class="info-icon">⌖</div>
+                <div>
+                    <h3>Our Address</h3>
+                    <p>Mahadev Faliyu, Piploi, Khambhat</p>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <div class="info-icon">✆</div>
+                <div>
+                    <h3>Phone Number</h3>
+                    <p>+91 93137 76272</p>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <div class="info-icon">✉</div>
+                <div>
+                    <h3>Email Address</h3>
+                    <p>patelaesha068@gmail.com</p>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <div class="info-icon">◷</div>
+                <div>
+                    <h3>Opening Hours</h3>
+                    <p>Monday - Saturday</p>
+                    <p>10:00 AM - 8:00 PM</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form">
+
+            <div class="form-heading">
+                <p class="section-label">SEND A LITTLE NOTE</p>
+                <h2>Send Us a <span>Message</span></h2>
+                <p>We will get back to you soon.</p>
+            </div>
+
+            <form id="contactForm">
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name"
+                               placeholder="Enter your name"
+                               required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email"
+                               placeholder="Enter your email"
+                               required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone"
+                           placeholder="Enter your phone number"
+                           pattern="[0-9]{10}"
+                           maxlength="10"
+                           title="Please enter a 10-digit phone number"
+                           required>
+                </div>
+
+                <div class="form-group">
+                    <label for="service">Select Service</label>
+                    <select id="service" required>
+                        <option value="">Choose your service</option>
+                        <option>Classic French Nails</option>
+                        <option>Nail Extensions</option>
+                        <option>Wedding Nail Art</option>
+                        <option>Chrome Nails</option>
+                        <option>Gel Polish</option>
+                        <option>Flower Nail Art</option>
+                        <option>Glitter Nail Art</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Your Message</label>
+                    <textarea id="message"
+                              placeholder="Tell us about your dream nail design..."
+                              rows="5"
+                              required></textarea>
+                </div>
+
+                <button type="submit" class="send-btn">
+                    Send Message <span>↗</span>
+                </button>
+
+            </form>
+        </div>
+
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+        <div class="map-heading">
+            <p class="section-label">COME VISIT US</p>
+            <h2>Find Our <span>Studio</span></h2>
+        </div>
+
+        <div class="map-frame">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d1844.7278395100884!2d72.69803522819838!3d22.37417280076748!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sin!4v1796014832078!5m2!1sen!2sin"
+                width="100%"
+                height="350"
+                style="border:0;"
+                loading="lazy"
+                title="Nail Voguee Studio location">
+            </iframe>
+        </div>
+    </section>
+
+    <!-- Success Popup -->
+    <div class="success-popup" id="successPopup">
+        <div class="popup-box">
+            <button class="popup-close" id="popupClose">×</button>
+
+            <div class="popup-icon">♡</div>
+
+            <p class="section-label">MESSAGE RECEIVED</p>
+
+            <h2>Thank <span>You!</span></h2>
+
+            <p>
+                Your message has been received.
+                Thank you for connecting with
+                Nail Voguee Studio.
+            </p>
+
+            <button id="popupOk" class="popup-ok">
+                Lovely! ✨
+            </button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Nail Voguee Studio | Designed with Love ♡</p>
+    </footer>
+
+    <script src="../JAVASCRIPT/contact.js"></script>
+
+</body>
+</html>
